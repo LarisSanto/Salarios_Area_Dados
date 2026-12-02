@@ -1,7 +1,4 @@
-<!-- Capa animada superior -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2F2F2F&height=120&section=header" alt="Capa animada superior" width="1000" />
-</p> 
+
 
 
 # Projeto Salários na Área de Dados 📊 
@@ -43,8 +40,3 @@ https://imersao-dados-python-alura-larissa-dos-2025.streamlit.app/
 <br>
 <br>
 
-
-<!-- Capa animada inferior -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2F2F2F&height=120&section=footer" alt="Capa animada inferior" width="1000" />
-</p>
